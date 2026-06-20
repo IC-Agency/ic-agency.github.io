@@ -1,0 +1,9 @@
+# Thư mục file gốc upload — không được website sử dụng (giảm ~173MB)
+uploads/
+
+# File preview nội bộ của công cụ thiết kế
+.thumbnail
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
